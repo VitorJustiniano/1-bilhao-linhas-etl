@@ -66,6 +66,8 @@ db.sqlite3-journal
 instance/
 .webassets-cache
 
+data/measurements.txt
+
 # Scrapy stuff:
 .scrapy
 

@@ -1,0 +1,13 @@
+[tool.poetry]
+name = "etl-1bilhao-linhas"
+version = "0.1.0"
+description = ""
+authors = ["Vitor Justiniano <vitor.mjustiniano@hotmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = ">=3.13"
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
